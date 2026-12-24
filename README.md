@@ -73,12 +73,6 @@ FROM 'parquet/SENSEX_05min.parquet'
 WHERE ts >= '2024-01-01';
 ```
 
-## Adding Data or Reporting Issues
-
-1. Add a CSV to the matching timeframe and year folder, using the same header as the existing files for that timeframe and period.
-2. Rebuild the Parquet files using the command above.
-3. Report suspected gaps or corrections through the repository's issue tracker, including the timeframe, date and supporting details.
-
 ## Related Datasets
 
 - NIFTY Index OHLC data: [https://github.com/technovusin/nifty50-historical-data](https://github.com/technovusin/nifty50-historical-data)
